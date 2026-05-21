@@ -26,3 +26,6 @@ Site de e-commerce completo para joias premium, desenvolvido com HTML5, CSS3 e J
 
 - Se desejar atualizar imagens, substitua os arquivos dentro da pasta `assets/`.
 - O botão do WhatsApp usa um número de exemplo. Substitua `5511999999999` pelo seu número real.
+
+
+**
